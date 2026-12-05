@@ -1,0 +1,202 @@
+:root {
+    --bg-main: #0b0f19;
+    --bg-darker: #070a12;
+    --bg-card: #131a2a;
+    --accent-color: #00d4ff;
+    --accent-hover: #00b8e6;
+    --text-main: #f8fafc;
+    --text-muted-custom: #94a3b8;
+    --border-subtle: rgba(255, 255, 255, 0.1);
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 85px;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    background-color: var(--bg-main);
+    color: var(--text-main);
+    line-height: 1.6;
+}
+
+.fw-extrabold {
+    font-weight: 800;
+}
+
+.text-accent {
+    color: var(--accent-color) !important;
+}
+
+.text-light-muted {
+    color: var(--text-muted-custom);
+}
+
+.max-w-700 {
+    max-width: 700px;
+}
+
+/* Navbar con fondo sólido para evitar superposición al hacer scroll */
+.custom-navbar {
+    background-color: #090d16;
+    border-bottom: 1px solid rgba(0, 212, 255, 0.25);
+    z-index: 1050;
+}
+
+/* Bordes en los enlaces del menú */
+.custom-navbar .nav-link {
+    color: var(--text-main);
+    font-weight: 500;
+    padding: 0.45rem 0.9rem;
+    border: 1px solid rgba(255, 255, 255, 0.16);
+    border-radius: 8px;
+    background-color: rgba(255, 255, 255, 0.03);
+    transition: all 0.2s ease;
+}
+
+.custom-navbar .nav-link:hover,
+.custom-navbar .nav-link.active {
+    color: var(--accent-color) !important;
+    border-color: var(--accent-color);
+    background-color: rgba(0, 212, 255, 0.1);
+}
+
+/* Botones */
+.btn-accent {
+    background-color: var(--accent-color);
+    color: #070a12;
+    border: none;
+    transition: all 0.25s ease;
+}
+
+.btn-accent:hover {
+    background-color: var(--accent-hover);
+    color: #070a12;
+    transform: translateY(-2px);
+}
+
+/* Borde marcado en el botón de Contactanos del menú */
+.custom-navbar .btn-accent {
+    border: 1px solid var(--accent-color);
+    box-shadow: 0 0 0 1px rgba(0, 212, 255, 0.25);
+}
+
+/* Hero Section */
+.hero-section {
+    min-height: 92vh;
+    padding-top: 90px;
+    padding-bottom: 60px;
+    background: radial-gradient(circle at top right, rgba(0, 212, 255, 0.12), transparent 50%),
+                var(--bg-main);
+}
+
+.badge-tech {
+    background-color: rgba(0, 212, 255, 0.12);
+    color: var(--accent-color);
+    border: 1px solid rgba(0, 212, 255, 0.3);
+    font-weight: 600;
+}
+
+.hero-card {
+    background-color: var(--bg-card);
+    border: 1px solid var(--border-subtle);
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.4);
+}
+
+.bg-dark-subtle-custom {
+    background-color: rgba(255, 255, 255, 0.04);
+}
+
+/* Secciones */
+.section-darker {
+    background-color: var(--bg-darker);
+}
+
+.service-card {
+    background-color: var(--bg-card);
+    border: 1px solid var(--border-subtle);
+    color: var(--text-main);
+    border-radius: 1rem;
+    transition: transform 0.25s ease, border-color 0.25s ease;
+}
+
+.service-card:hover {
+    transform: translateY(-5px);
+    border-color: var(--accent-color);
+}
+
+.icon-box {
+    width: 56px;
+    height: 56px;
+    border-radius: 12px;
+    background-color: rgba(0, 212, 255, 0.1);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Tabla */
+.custom-table {
+    --bs-table-bg: var(--bg-card);
+    --bs-table-hover-bg: #1a2338;
+}
+
+.about-box {
+    background-color: var(--bg-card);
+    border: 1px solid var(--border-subtle);
+}
+
+/* Contacto y Formulario */
+.contact-link-card {
+    background-color: var(--bg-card);
+    border: 1px solid var(--border-subtle);
+    transition: border-color 0.2s ease, transform 0.2s ease;
+}
+
+.contact-link-card:hover {
+    border-color: var(--accent-color);
+    transform: translateX(4px);
+}
+
+.social-btn {
+    width: 44px;
+    height: 44px;
+    border-radius: 50%;
+    background-color: var(--bg-card);
+    border: 1px solid var(--border-subtle);
+    color: var(--text-main);
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+    transition: all 0.2s ease;
+}
+
+.social-btn:hover {
+    background-color: var(--accent-color);
+    color: #070a12;
+    border-color: var(--accent-color);
+}
+
+.form-wrapper {
+    background-color: var(--bg-card);
+    border: 1px solid var(--border-subtle);
+}
+
+.custom-input {
+    background-color: var(--bg-main);
+    border: 1px solid var(--border-subtle);
+    color: var(--text-main);
+}
+
+.custom-input:focus {
+    background-color: var(--bg-main);
+    color: var(--text-main);
+    border-color: var(--accent-color);
+    box-shadow: 0 0 0 0.2rem rgba(0, 212, 255, 0.2);
+}
+
+.custom-input::placeholder {
+    color: #64748b;
+}
